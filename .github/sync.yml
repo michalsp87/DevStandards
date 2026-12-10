@@ -1,0 +1,14 @@
+michalsp87/OllamaApp:
+  - source: shared/agents/common.md
+    dest: docs/agents/common.md
+  - source: shared/github/labeler.yml
+    dest: .github/labeler.yml
+  - source: shared/github/dependabot.yml
+    dest: .github/dependabot.yml
+
+# MyNotes keeps its own dependabot.yml (custom package groups).
+michalsp87/MyNotes:
+  - source: shared/agents/common.md
+    dest: docs/agents/common.md
+  - source: shared/github/labeler.yml
+    dest: .github/labeler.yml
